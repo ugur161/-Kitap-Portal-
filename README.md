@@ -23,4 +23,4 @@
 ## ▶️ Kurulum
 1. Projeyi bilgisayarına klonla:  
    ```bash
-   git clone https://github.com/uğur161/KitapPortali.git
+https://github.com/ugur161/-Kitap-Portal-
